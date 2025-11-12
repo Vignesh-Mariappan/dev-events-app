@@ -5,7 +5,7 @@ import { events } from "@/lib/constants";
 const Page = () => {
   return (
     <section>
-      <h1 className="text-center">The Hub For Every Dev <br /> Event One Mustn't Miss</h1>
+      <h1 className="text-center">The Hub For Every Dev <br /> Event One Mustn&apos;t Miss</h1>
       <p className="text-center mt-5">Hackathons, Meetups, Conferences, All In One</p>
 
       <ExploreBtn />
